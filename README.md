@@ -15,6 +15,8 @@ The two boards use different screens and pins, so use the sketch that matches yo
 
 ## What you need
 
+> **No memory card needed.** The radio stores its settings, logo, sound and stations in the board's own memory.
+
 | 3.5" board, front | 3.5" board, back | Speaker |
 | --- | --- | --- |
 | <img src="docs/images/board-3.5-front.jpg" alt="Front of the 3.5 inch board, showing the screen" width="220"> | <img src="docs/images/board-3.5-back.jpg" alt="Back of the 3.5 inch board, showing its connectors" width="220"> | <img src="docs/images/speaker.jpg" alt="Small speaker with a 2-pin plug" width="180"> |
@@ -50,6 +52,7 @@ See the [Bluetooth parts and wiring guide](docs/BLUETOOTH.md) for how to connect
 - Charging detection, with the option to turn the screen off while charging
 - Lock screen, and a rotate button for portrait or landscape
 - Optional Bluetooth headphones on the 2.8" version, using two add-on boards
+- No memory card needed
 - On-screen Wi-Fi setup that remembers up to 5 networks
 - Upload your own logo, start-up sound and station list from your phone
 

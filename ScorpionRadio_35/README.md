@@ -9,6 +9,7 @@ Just want to use the radio? [Flash the ready-made firmware](../docs/FLASHING.md)
 - LCDWiki ES3C35P board
 - Small speaker with a 2-pin 1.25 mm plug, for the **SPEAKER** socket
 - USB cable that carries data
+- **No memory card needed.** You can use one for the logo and sound, but you can also upload those from your phone
 - Arduino IDE
 
 | Front | Back | Speaker |

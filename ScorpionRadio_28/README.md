@@ -12,6 +12,7 @@ Just want to use the radio? [Flash the ready-made firmware](../docs/FLASHING.md)
   <img src="../docs/images/speaker.jpg" alt="Small speaker with a 2-pin plug" width="160">
 
 - USB cable that carries data
+- **No memory card needed**
 - Arduino IDE
 
 ## Install
@@ -42,7 +43,7 @@ The partition scheme matters: the radio keeps its files in that part of the flas
 2. Tap your Wi-Fi network, type the password and confirm.
 3. The radio screen opens and starts playing.
 
-You can calibrate again later from **MENU > Recalibrate touch**. No SD card is needed.
+You can calibrate again later from **MENU > Recalibrate touch**.
 
 ## Optional: Bluetooth headphones
 
