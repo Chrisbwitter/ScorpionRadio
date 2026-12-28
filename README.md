@@ -57,6 +57,10 @@ Station streams are run by third parties, so addresses can change or stop workin
 
 Country station lists come from [Radio Browser](https://www.radio-browser.info/).
 
+## Made with the help of AI
+
+Scorpion Radio and all the ideas behind it are by Scorpion Technologies. The code and guides were made with the help of Claude, Anthropic's AI assistant, and the radio was built and tested by Scorpion Technologies.
+
 ## Licence
 
 Copyright (C) 2026 Scorpion Technologies.
