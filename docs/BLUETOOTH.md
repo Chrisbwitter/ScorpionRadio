@@ -34,7 +34,7 @@ flowchart LR
 
 - Unplug USB **and** the battery before wiring.
 - Go by the names printed on your boards, not by wire colour or position. Layouts vary between sellers.
-- Find the 5V, 3.3V and ground pins with a multimeter before connecting power. LCDWiki's page does not list the voltage or pin order of these sockets.
+- Find the 3.3V and ground pins with a multimeter before connecting power. Both add-on boards use 3.3V in this wiring. LCDWiki's page does not list the voltage or pin order of these sockets.
 
 ## 1. Radio board to PCM5102
 
@@ -68,7 +68,7 @@ Check the four pads on the back. Without the right settings there may be no soun
 | Right (ROUT) | AUDIO_R |
 | Audio ground (AGND) | AGND |
 
-Keep these three wires short. Use AGND here, not the KCX power ground (PGND), to help avoid hum.
+Keep these three wires short. Use AGND here, not the KCX power ground, to help avoid hum.
 
 ## 3. Radio board to KCX_BT_EMITTER
 
@@ -77,12 +77,14 @@ Keep these three wires short. Use AGND here, not the KCX power ground (PGND), to
 | GPIO 43 (TX) | RX | Commands to the module |
 | GPIO 44 (RX) | TX | Replies from the module |
 | GPIO 21 | LINK | Shows when headphones are connected |
-| 5V | +5V | Power |
-| GND | PGND | Power ground |
+| 3.3V | VCC (may be marked +5V) | Power |
+| GND | GND (may be marked PGND) | Power ground |
 
 TX and RX cross over: TX on one board goes to RX on the other.
 
-ESP32-S3 pins are made for 3.3V. Before connecting the KCX **TX** and **LINK** pins, power the module and check that neither goes above 3.3V. If one does, use a level shifter on that wire.
+This is the wiring used on the original 2.8" radio, with the KCX powered from 3.3V. Some sellers list 3.5V to 5V for this module, so if yours does not start or keeps cutting out, check its seller's instructions.
+
+If you power the KCX from 5V instead, first check with a multimeter that its **TX** and **LINK** pins stay at or below 3.3V. ESP32-S3 pins are made for 3.3V, so use a level shifter on any wire that goes higher.
 
 The KCX module can send or receive. Its solder joint must be set to **TX** (transmit) for headphones.
 
@@ -105,7 +107,7 @@ The KCX module can send or receive. Its solder joint must be set to **TX** (tran
 | No headphones in the list | They are in pairing mode, close by and not connected to a phone |
 | Connected but silent | H3L is set to H, SCK goes to ground, and the audio wires are correct |
 | Sound on one side only | The AUDIO_L and AUDIO_R wires |
-| Hum or buzz | The PCM5102 AGND goes to the KCX AGND, and the audio wires are short |
+| Hiss, hum or buzz | The PCM5102 GND goes back to the radio board's ground, its AGND goes to the KCX AGND, and the audio wires are short |
 | Board will not upload over the UART socket | Unplug the KCX module, because it shares GPIO 43 and 44 |
 
 ## 3.5" board
