@@ -13,6 +13,11 @@ A touchscreen internet radio for ESP32-S3 display boards, by Scorpion Technologi
 
 The two boards use different screens and pins, so use the sketch that matches yours.
 
+## Install
+
+- **Easiest:** [flash the ready-made firmware](docs/FLASHING.md) from your browser. No Arduino IDE needed.
+- **To change the code:** follow the setup guide for your board above.
+
 ## Features
 
 - 22 themes with their own backgrounds, including classic radios, tape decks and record players
@@ -40,3 +45,11 @@ The two boards use different screens and pins, so use the sketch that matches yo
 Station streams are run by third parties, so addresses can change or stop working.
 
 Country station lists come from [Radio Browser](https://www.radio-browser.info/).
+
+## Licence
+
+Copyright (C) 2026 Scorpion Technologies.
+
+The code is licensed under the [GNU General Public License v3.0](LICENSE). You can use, change and share it, but if you share your version you must provide its source code under the same licence. It comes with no warranty.
+
+The ready-made firmware includes ESP32-audioI2S (GPL v3), LovyanGFX and the Arduino core for ESP32, each under its own licence.

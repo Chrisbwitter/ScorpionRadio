@@ -2,6 +2,8 @@
 
 For the **LCDWiki ES3C28P** board (ILI9341V display, FT6336G touch, ES8311 audio).
 
+Just want to use the radio? [Flash the ready-made firmware](../docs/FLASHING.md) instead. The steps below are for building it yourself.
+
 ## What you need
 
 - LCDWiki ES3C28P board
