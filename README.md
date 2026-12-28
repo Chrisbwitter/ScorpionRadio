@@ -24,6 +24,15 @@ The two boards use different screens and pins, so use the sketch that matches yo
 - **Optional:** two add-on boards for [Bluetooth headphones](docs/BLUETOOTH.md) (2.8" version only)
 - **Optional:** the [start-up logo and sound files](docs/LOGO_AND_SOUND.md)
 
+### Extra boards for Bluetooth headphones (optional, 2.8" version only)
+
+| | Front | Back |
+| --- | --- | --- |
+| **KCX_BT_EMITTER V1.7** | <img src="docs/images/kcx-front.jpg" alt="Front of the KCX_BT_EMITTER Bluetooth board" width="330"> | <img src="docs/images/kcx-back.jpg" alt="Back of the KCX_BT_EMITTER V1.7, showing the pin names" width="330"> |
+| **PCM5102 DAC** | <img src="docs/images/pcm5102-front.jpg" alt="Front of the PCM5102 audio board" width="330"> | <img src="docs/images/pcm5102-back.jpg" alt="Back of the PCM5102 audio board, showing the pin names" width="330"> |
+
+See the [Bluetooth parts and wiring guide](docs/BLUETOOTH.md) for how to connect them.
+
 ## Install
 
 - **Easiest:** [flash the ready-made firmware](docs/FLASHING.md) from your browser. No Arduino IDE needed. The files are on the [releases page](https://github.com/Chrisbwitter/ScorpionRadio/releases/latest).
