@@ -26,9 +26,13 @@ The ESP32-S3 cannot send music to Bluetooth headphones by itself, so the radio u
 | --- | --- |
 | <img src="images/kcx-front.jpg" alt="Front of the KCX_BT_EMITTER, showing the PAIR button and TX/RX pads" width="360"> | <img src="images/kcx-back.jpg" alt="Back of the KCX_BT_EMITTER V1.7, showing the pin names" width="360"> |
 
-Yours may come with an aerial, which clips onto the small round socket on the front:
+Yours may come with an antenna. Its small gold connector presses onto the round socket on the front of the board:
 
-<img src="images/kcx-aerial.jpg" alt="KCX_BT_EMITTER beside its clip-on aerial" width="600">
+<img src="images/kcx-antenna.jpg" alt="Clip-on antenna for the KCX Bluetooth board" width="600">
+
+The antenna next to the board:
+
+<img src="images/kcx-aerial.jpg" alt="KCX_BT_EMITTER beside its clip-on antenna" width="600">
 
 ### PCM5102 DAC
 

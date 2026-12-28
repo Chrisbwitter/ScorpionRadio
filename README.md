@@ -31,6 +31,10 @@ The two boards use different screens and pins, so use the sketch that matches yo
 | **KCX_BT_EMITTER V1.7** | <img src="docs/images/kcx-front.jpg" alt="Front of the KCX_BT_EMITTER Bluetooth board" width="330"> | <img src="docs/images/kcx-back.jpg" alt="Back of the KCX_BT_EMITTER V1.7, showing the pin names" width="330"> |
 | **PCM5102 DAC** | <img src="docs/images/pcm5102-front.jpg" alt="Front of the PCM5102 audio board" width="330"> | <img src="docs/images/pcm5102-back.jpg" alt="Back of the PCM5102 audio board, showing the pin names" width="330"> |
 
+**Bluetooth antenna**, which clips onto the KCX board:
+
+<img src="docs/images/kcx-antenna.jpg" alt="Clip-on antenna for the KCX Bluetooth board" width="600">
+
 See the [Bluetooth parts and wiring guide](docs/BLUETOOTH.md) for how to connect them.
 
 ## Install
