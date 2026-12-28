@@ -18,12 +18,14 @@ The two boards use different screens and pins, so use the sketch that matches yo
 - Pause, and skip back or forward 15 seconds
 - Charging detection, with the option to turn the screen off while charging
 - Lock screen, and a rotate button for portrait or landscape
+- Optional Bluetooth headphones on the 2.8" version, using two add-on boards
 - On-screen Wi-Fi setup that remembers up to 5 networks
 - Upload your own logo, start-up sound and station list from your phone
 
 ## Guides
 
 - [How to use the radio](docs/USING.md)
+- [Bluetooth headphones: parts and wiring](docs/BLUETOOTH.md) (2.8" version)
 - [Customising the logo, sound and stations](docs/CUSTOMISING.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 

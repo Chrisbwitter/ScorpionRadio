@@ -41,17 +41,6 @@ You can calibrate again later from **MENU > Recalibrate touch**. No SD card is n
 
 ## Optional: Bluetooth headphones
 
-This needs a KCX_BT_EMITTER V1.7 module and a PCM5102 DAC. The sketch uses these ESP32-S3 pins:
-
-| Sketch name | GPIO |
-| --- | --- |
-| `KCX_RX_PIN` (ESP32 receives) | 44 |
-| `KCX_TX_PIN` (ESP32 sends) | 43 |
-| `KCX_LINK` | 21 |
-| `DAC2_BCK` | 2 |
-| `DAC2_WS` | 3 |
-| `DAC2_DIN` | 14 |
-
-Put the headphones in pairing mode, then use **MENU > Bluetooth > Search**.
+You need two add-on boards: a **KCX_BT_EMITTER V1.7** and a **PCM5102 DAC**. See the [parts list and wiring guide](../docs/BLUETOOTH.md).
 
 Next: [how to use the radio](../docs/USING.md)

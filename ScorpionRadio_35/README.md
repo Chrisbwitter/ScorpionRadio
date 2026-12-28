@@ -47,6 +47,6 @@ Put `logo.jpg` and `logo.wav` in a folder named `Logo` on the card to use your o
 
 ## Bluetooth
 
-Bluetooth headphones are switched off in this version because the pins used on the 2.8" board are taken. To add them, wire the module to free pins, fill in the pin numbers and set `BT_FITTED` to `1` in the sketch.
+Bluetooth headphones are not supported on this board yet, because it does not have enough spare pins on its connectors. The [Bluetooth guide](../docs/BLUETOOTH.md#35-board) explains why.
 
 Next: [how to use the radio](../docs/USING.md)
