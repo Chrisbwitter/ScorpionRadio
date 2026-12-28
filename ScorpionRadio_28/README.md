@@ -43,4 +43,6 @@ You can calibrate again later from **MENU > Recalibrate touch**. No SD card is n
 
 You need two add-on boards: a **KCX_BT_EMITTER V1.7** and a **PCM5102 DAC**. See the [parts list and wiring guide](../docs/BLUETOOTH.md).
 
+To add the start-up logo and sound, see [Start-up logo and sound](../docs/LOGO_AND_SOUND.md).
+
 Next: [how to use the radio](../docs/USING.md)

@@ -1,5 +1,7 @@
 # Scorpion Radio
 
+![Scorpion Technologies logo](extras/Logo/logo.jpg)
+
 A touchscreen internet radio for ESP32-S3 display boards, by Scorpion Technologies.
 
 ## Pick your version
@@ -26,6 +28,7 @@ The two boards use different screens and pins, so use the sketch that matches yo
 
 - [How to use the radio](docs/USING.md)
 - [Bluetooth headphones: parts and wiring](docs/BLUETOOTH.md) (2.8" version)
+- [Start-up logo and sound: install ours or make your own](docs/LOGO_AND_SOUND.md)
 - [Customising the logo, sound and stations](docs/CUSTOMISING.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
 

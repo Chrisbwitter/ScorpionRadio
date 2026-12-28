@@ -43,7 +43,7 @@ If taps land on the opposite side of the screen, change `TOUCH_FLIP` to `1` near
 
 ## Optional: SD card
 
-Put `logo.jpg` and `logo.wav` in a folder named `Logo` on the card to use your own start screen and sound.
+Copy the [`Logo`](../extras/Logo) folder onto the card to use its start screen and sound. See [Start-up logo and sound](../docs/LOGO_AND_SOUND.md) for the steps and how to make your own.
 
 ## Bluetooth
 

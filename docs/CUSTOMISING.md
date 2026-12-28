@@ -17,6 +17,8 @@
 
 The upload page has no password, so anyone on the same Wi-Fi can use it. Use the radio on a network you trust.
 
+For sizes, formats and ready-made files, see [Start-up logo and sound](LOGO_AND_SOUND.md).
+
 ## Station list format
 
 Put one station on each line, with the name and stream address separated by `|`:
