@@ -9,7 +9,7 @@ This is the easiest way to install Scorpion Radio. You do not need the Arduino I
 | 2.8" LCDWiki ES3C28P | [`ScorpionRadio_2.8inch.bin`](../firmware/ScorpionRadio_2.8inch.bin) |
 | 3.5" LCDWiki ES3C35P | [`ScorpionRadio_3.5inch.bin`](../firmware/ScorpionRadio_3.5inch.bin) |
 
-Open the file's page and use the **Download raw file** button. The files are for these boards only.
+You can also get both files from the [releases page](https://github.com/Chrisbwitter/ScorpionRadio/releases/latest). If you use the links above, choose **Download raw file** on the page that opens. The files are for these boards only.
 
 **Flashing clears the Wi-Fi details and settings saved on the radio.**
 

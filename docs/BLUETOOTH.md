@@ -20,6 +20,22 @@ The ESP32-S3 cannot send music to Bluetooth headphones by itself, so the radio u
 | Two 4-pin 1.25 mm connector leads | For the board's expansion and UART sockets |
 | Thin hook-up wire and a soldering iron | |
 
+### KCX_BT_EMITTER V1.7
+
+| Front | Back, with pin names |
+| --- | --- |
+| <img src="images/kcx-front.jpg" alt="Front of the KCX_BT_EMITTER, showing the PAIR button and TX/RX pads" width="360"> | <img src="images/kcx-back.jpg" alt="Back of the KCX_BT_EMITTER V1.7, showing the pin names" width="360"> |
+
+Yours may come with an aerial, which clips onto the small round socket on the front:
+
+<img src="images/kcx-aerial.jpg" alt="KCX_BT_EMITTER beside its clip-on aerial" width="600">
+
+### PCM5102 DAC
+
+| Front | Back, with pin names and solder pads |
+| --- | --- |
+| <img src="images/pcm5102-front.jpg" alt="Front of the PCM5102 DAC, showing the pins and headphone socket" width="360"> | <img src="images/pcm5102-back.jpg" alt="Back of the PCM5102 DAC, showing pin names and pads H1L to H4L" width="360"> |
+
 ## How it connects
 
 ```mermaid
@@ -41,7 +57,7 @@ flowchart LR
 | Radio board | PCM5102 | Purpose |
 | --- | --- | --- |
 | GPIO 2 | BCK | Bit clock |
-| GPIO 3 | LCK (or LRCK) | Left/right clock |
+| GPIO 3 | LCK (marked LRCK on the back) | Left/right clock |
 | GPIO 14 | DIN | Sound data |
 | 3.3V | VIN | Power |
 | GND | GND | Ground |
@@ -64,9 +80,9 @@ Check the four pads on the back. Without the right settings there may be no soun
 
 | PCM5102 line out | KCX_BT_EMITTER |
 | --- | --- |
-| Left (LROUT or LOUT) | AUDIO_L |
-| Right (ROUT) | AUDIO_R |
-| Audio ground (AGND) | AGND |
+| LROUT (left) | AUDIO_L |
+| ROUT (right) | AUDIO_R |
+| AGND (audio ground) | AGND |
 
 Keep these three wires short. Use AGND here, not the KCX power ground, to help avoid hum.
 
@@ -77,16 +93,16 @@ Keep these three wires short. Use AGND here, not the KCX power ground, to help a
 | GPIO 43 (TX) | RX | Commands to the module |
 | GPIO 44 (RX) | TX | Replies from the module |
 | GPIO 21 | LINK | Shows when headphones are connected |
-| 3.3V | VCC (may be marked +5V) | Power |
-| GND | GND (may be marked PGND) | Power ground |
+| 3.3V | +5V (the power pin) | Power |
+| GND | PGND | Power ground |
 
 TX and RX cross over: TX on one board goes to RX on the other.
 
-This is the wiring used on the original 2.8" radio, with the KCX powered from 3.3V. Some sellers list 3.5V to 5V for this module, so if yours does not start or keeps cutting out, check its seller's instructions.
+This is the wiring used on the original 2.8" radio. The KCX is powered from 3.3V, even though its power pin is marked **+5V**. Some sellers list 3.5V to 5V for this module, so if yours does not start or keeps cutting out, check its seller's instructions.
 
 If you power the KCX from 5V instead, first check with a multimeter that its **TX** and **LINK** pins stay at or below 3.3V. ESP32-S3 pins are made for 3.3V, so use a level shifter on any wire that goes higher.
 
-The KCX module can send or receive. Its solder joint must be set to **TX** (transmit) for headphones.
+The KCX module can send or receive. For headphones it must be set to transmit (**TX**), using the pads marked **TX/RX** near the PAIR button. Check your seller's instructions for which way to set them.
 
 ## 4. Connect your headphones
 

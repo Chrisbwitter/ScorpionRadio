@@ -7,9 +7,23 @@ Just want to use the radio? [Flash the ready-made firmware](../docs/FLASHING.md)
 ## What you need
 
 - LCDWiki ES3C35P board
-- Speaker
+- Small speaker with a 2-pin 1.25 mm plug, for the **SPEAKER** socket
 - USB cable that carries data
 - Arduino IDE
+
+| Front | Back | Speaker |
+| --- | --- | --- |
+| <img src="../docs/images/board-3.5-front.jpg" alt="Front of the 3.5 inch board, showing the screen" width="240"> | <img src="../docs/images/board-3.5-back.jpg" alt="Back of the 3.5 inch board, showing its connectors" width="240"> | <img src="../docs/images/speaker.jpg" alt="Small speaker with a 2-pin plug" width="190"> |
+
+### Sockets on the back
+
+| Label | Use |
+| --- | --- |
+| USB-C | Power and flashing |
+| SPEAKER | Speaker |
+| BAT | 3.7V lithium battery (optional). Check + and - against the board before connecting |
+| microSD slot | Optional card for the start-up logo and sound |
+| BOOT and RESET | Buttons used if the board is not found when flashing |
 
 ## Install
 

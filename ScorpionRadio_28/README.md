@@ -8,6 +8,9 @@ Just want to use the radio? [Flash the ready-made firmware](../docs/FLASHING.md)
 
 - LCDWiki ES3C28P board
 - Speaker, connected to the 2-pin "Horn" socket
+
+  <img src="../docs/images/speaker.jpg" alt="Small speaker with a 2-pin plug" width="160">
+
 - USB cable that carries data
 - Arduino IDE
 

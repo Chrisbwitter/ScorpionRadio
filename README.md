@@ -13,9 +13,20 @@ A touchscreen internet radio for ESP32-S3 display boards, by Scorpion Technologi
 
 The two boards use different screens and pins, so use the sketch that matches yours.
 
+## What you need
+
+| 3.5" board, front | 3.5" board, back | Speaker |
+| --- | --- | --- |
+| <img src="docs/images/board-3.5-front.jpg" alt="Front of the 3.5 inch board, showing the screen" width="220"> | <img src="docs/images/board-3.5-back.jpg" alt="Back of the 3.5 inch board, showing its connectors" width="220"> | <img src="docs/images/speaker.jpg" alt="Small speaker with a 2-pin plug" width="180"> |
+
+- One of the two boards above, and a small speaker with a 2-pin 1.25 mm plug
+- A USB-C cable that carries data
+- **Optional:** two add-on boards for [Bluetooth headphones](docs/BLUETOOTH.md) (2.8" version only)
+- **Optional:** the [start-up logo and sound files](docs/LOGO_AND_SOUND.md)
+
 ## Install
 
-- **Easiest:** [flash the ready-made firmware](docs/FLASHING.md) from your browser. No Arduino IDE needed.
+- **Easiest:** [flash the ready-made firmware](docs/FLASHING.md) from your browser. No Arduino IDE needed. The files are on the [releases page](https://github.com/Chrisbwitter/ScorpionRadio/releases/latest).
 - **To change the code:** follow the setup guide for your board above.
 
 ## Features
