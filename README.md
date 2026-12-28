@@ -48,7 +48,7 @@ See the [Bluetooth parts and wiring guide](docs/BLUETOOTH.md) for how to connect
 
 - 22 themes with their own backgrounds, including classic radios, tape decks and record players
 - Built-in UK station list, plus station lists for 61 countries
-- Pause, and skip back or forward 15 seconds
+- Pause live radio for up to about 3 minutes, and skip back or forward 15 seconds
 - Charging detection, with the option to turn the screen off while charging
 - Lock screen, and a rotate button for portrait or landscape
 - Optional Bluetooth headphones on the 2.8" version, using two add-on boards
