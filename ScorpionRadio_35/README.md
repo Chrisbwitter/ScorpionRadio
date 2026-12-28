@@ -1,0 +1,52 @@
+# Scorpion Radio: 3.5" version
+
+For the **LCDWiki ES3C35P** board (320x480 ST77922 display, ES8311 audio).
+
+## What you need
+
+- LCDWiki ES3C35P board
+- Speaker
+- USB cable that carries data
+- Arduino IDE
+
+## Install
+
+1. In the Arduino IDE, open **Boards Manager** and install **esp32 by Espressif Systems**.
+2. In **Library Manager**, install **LovyanGFX**.
+3. Install **ESP32-audioI2S** by schreibfaul1, version 3.x or newer.
+4. Download this repository with **Code > Download ZIP** and unzip it.
+5. Open `ScorpionRadio_35/ScorpionRadio_35.ino`. Keep all the files in that folder together.
+6. Connect the board and choose its port under **Tools > Port**.
+7. Set these options in the **Tools** menu:
+
+| Setting | Value |
+| --- | --- |
+| Board | ESP32S3 Dev Module |
+| Flash Size | 16MB |
+| PSRAM | OPI PSRAM |
+| Partition Scheme | 16M Flash (3MB APP/9.9MB FATFS) |
+| USB CDC On Boot | Enabled |
+
+8. Click **Upload**.
+
+The partition scheme matters: the radio keeps its files in that part of the flash.
+
+Comments at the top of the sketch mention copying `LGFX_ES3C35P.hpp` and `stations.h` from other projects. Both are already included here.
+
+## First start
+
+1. Wait for the start screen to finish.
+2. Tap your Wi-Fi network, type the password and confirm.
+3. The radio screen opens and starts playing.
+
+If taps land on the opposite side of the screen, change `TOUCH_FLIP` to `1` near the top of the sketch and upload again.
+
+## Optional: SD card
+
+Put `logo.jpg` and `logo.wav` in a folder named `Logo` on the card to use your own start screen and sound.
+
+## Bluetooth
+
+Bluetooth headphones are switched off in this version because the pins used on the 2.8" board are taken. To add them, wire the module to free pins, fill in the pin numbers and set `BT_FITTED` to `1` in the sketch.
+
+Next: [how to use the radio](../docs/USING.md)

@@ -1,0 +1,37 @@
+# Scorpion Radio
+
+A touchscreen internet radio for ESP32-S3 display boards, by Scorpion Technologies.
+
+## Pick your version
+
+| Screen | Board | Sketch | Setup guide |
+| --- | --- | --- | --- |
+| 2.8" (240x320) | LCDWiki ES3C28P | [`ScorpionRadio_28`](ScorpionRadio_28) | [2.8" guide](ScorpionRadio_28/README.md) |
+| 3.5" (320x480) | LCDWiki ES3C35P | [`ScorpionRadio_35`](ScorpionRadio_35) | [3.5" guide](ScorpionRadio_35/README.md) |
+
+The two boards use different screens and pins, so use the sketch that matches yours.
+
+## Features
+
+- 22 themes with their own backgrounds, including classic radios, tape decks and record players
+- Built-in UK station list, plus station lists for 61 countries
+- Pause, and skip back or forward 15 seconds
+- Charging detection, with the option to turn the screen off while charging
+- Lock screen, and a rotate button for portrait or landscape
+- On-screen Wi-Fi setup that remembers up to 5 networks
+- Upload your own logo, start-up sound and station list from your phone
+
+## Guides
+
+- [How to use the radio](docs/USING.md)
+- [Customising the logo, sound and stations](docs/CUSTOMISING.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+
+## Libraries
+
+- [LovyanGFX](https://github.com/lovyan03/LovyanGFX)
+- [ESP32-audioI2S](https://github.com/schreibfaul1/ESP32-audioI2S), version 3.x or newer
+
+Station streams are run by third parties, so addresses can change or stop working.
+
+Country station lists come from [Radio Browser](https://www.radio-browser.info/).
